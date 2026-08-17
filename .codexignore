@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+.git/
+
+test/
+
+pip/
+
+.env
+
+user_memory.json

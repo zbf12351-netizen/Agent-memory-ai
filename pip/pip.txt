@@ -1,0 +1,9 @@
+ollama
+python-dotenv
+orjson
+numpy
+chromadb
+sentence-transformers
+requests
+httpx
+faiss-cpu

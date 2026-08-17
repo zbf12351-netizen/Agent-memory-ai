@@ -1,0 +1,35 @@
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+
+# IDE
+.idea/
+.vscode/
+
+
+# 环境
+.venv/
+venv/
+.env
+
+
+# 用户记忆数据
+memory/users/
+user_memory.json
+
+
+# 日志
+*.log
+
+
+# 模型文件
+*.bin
+*.gguf
+*.pt
+*.pth
+
+
+# 测试缓存
+.pytest_cache/
